@@ -1,6 +1,6 @@
 # 小满 · 数字华容道｜交付记录
 
-记录日期：2026-12-17 · 工作区：`/Users/xudongchen/Desktop/GitHub项目-华容道`
+记录日期：2026-12-17 · 工作区：`/Users/xudongchen/Desktop/项目/源码项目/xiaoman-slide`
 
 ## 一句话状态
 
@@ -101,3 +101,9 @@ npm run test:deployment && node tests/anonymous.mjs
 - **根因：** `styles.css` 的 `.board` 固定 3 列，`.board.size-4` 只覆盖了间距与内边距，漏了四列轨道。
 - **修复：** 在 `.board.size-4` 明确设置 `grid-template-columns: repeat(4, minmax(0, 1fr))`；3×3 的规则保持不变。
 - **防回归：** `tests/browser.mjs` 现在按格子的实际包围盒统计行列，要求桌面与 390px 手机上的 4×4 都是 16 格、4 行、4 列；`tests/anonymous.mjs` 也在线上匿名手机浏览器中检查这一点。截图 [4×4](screenshots/four-by-four.png) 与 [浏览器证据](screenshots/browser-proof.json) 已更新。
+
+## 8. 桌面目录整理（2026-12-27）
+
+- 当前工作区：`/Users/xudongchen/Desktop/项目/源码项目/xiaoman-slide`，目录名与 GitHub 仓库名一致；上一级 `~/Desktop/项目/` 按用途分为 `源码项目`、`工作仓库`、`个人仓库` 和 `归档`。
+- 第 6 节中的 `~/Desktop/GitHub项目-华容道` 与 `~/Desktop/GitHub项目-归档/` 是当时的历史位置，原文保留不改写；v1.0.0 快照现在位于 `/Users/xudongchen/Desktop/项目/归档/游戏项目/`，其中保留了 `小满-数字华容道_v1.0.0.zip` 与 `SHA256SUMS.txt`。
+- 这次只移动本地目录并更新路径说明：远端仓库、提交历史、`v1.0.0` 标签、线上地址和构建产物都没有变化。
