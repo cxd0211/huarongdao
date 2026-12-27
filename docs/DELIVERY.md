@@ -4,7 +4,7 @@
 
 ## 一句话状态
 
-**已完成并公开。** 在线试玩：[https://xiaoman-slide.xudongdedong.workers.dev/](https://xiaoman-slide.xudongdedong.workers.dev/)；源码仓库：[https://github.com/xudongdedong1988/xiaoman-slide](https://github.com/xudongdedong1988/xiaoman-slide)。
+**已完成并公开。** 在线试玩：[https://xiaoman-slide.xudongdedong.workers.dev/](https://xiaoman-slide.xudongdedong.workers.dev/)；源码仓库：[https://github.com/cxd0211/xiaoman-slide](https://github.com/cxd0211/xiaoman-slide)。
 
 代码、项目 brief、规则、测试与证据都在这个目录。用户通过 GitHub 设备登录授权后，公开仓库由 `publish-github.mjs` 创建并推送 `main`；构建产物的页脚与 README 已指向该仓库，并重新部署到同一个线上地址。
 
@@ -78,7 +78,7 @@ npm run test:deployment && node tests/anonymous.mjs
 
 2026-12-17，用户在 GitHub 设备登录页面输入一次性验证码并授权后：
 
-- 公开仓库已创建：[xudongdedong1988/xiaoman-slide](https://github.com/xudongdedong1988/xiaoman-slide)。
+- 公开仓库已创建：[cxd0211/xiaoman-slide](https://github.com/cxd0211/xiaoman-slide)。
 - `origin` 指向该仓库，`main` 已推送并设置上游；本地 `main` 与 `origin/main` 一致。
 - `.release/repository.txt` 保存仓库地址；随后构建清掉了占位链接，线上页脚“开源项目”与 README 都指向真实仓库。
 - 授权只用于这一次创建/推送，令牌只存在于执行进程的内存环境，不写入磁盘或 remote URL；没有把用户密码或令牌写入文件。
@@ -90,10 +90,10 @@ npm run test:deployment && node tests/anonymous.mjs
 
 ## 6. 后续运营状态（2026-12-17，交付后更新）
 
-- 根据项目所有者的决定，本项目恢复为**公开正常运营**：GitHub 仓库 `xudongdedong1988/xiaoman-slide` 为 public，可提交 Issue 与 Pull Request，不再设为只读归档；Release `v1.0.0` 仍指向原标签 `213857e`。
+- 根据项目所有者的决定，本项目恢复为**公开正常运营**：GitHub 仓库 `cxd0211/xiaoman-slide` 为 public，可提交 Issue 与 Pull Request，不再设为只读归档；Release `v1.0.0` 仍指向原标签 `213857e`。
 - 本地目录由 `~/Desktop/GitHub项目` 更名为 `~/Desktop/GitHub项目-华容道`；远端、提交历史、`v1.0.0` 标签、代码内容与线上地址均未改变。旧项目只是被整理和重命名，没有被删除或重写。
 - 线上站继续可用：<https://xiaoman-slide.xudongdedong.workers.dev/>。v1.0.0 的历史源码快照与校验保存在 `~/Desktop/GitHub项目-归档/`，仅作历史留档，不代表当前运营状态。
-- 「捏捏乐」是另一个独立项目（独立目录、仓库、Worker 与存储键）：<https://github.com/xudongdedong1988/nieniele>。
+- 「捏捏乐」是另一个独立项目（独立目录、仓库、Worker 与存储键）：<https://github.com/cxd0211/nieniele>。
 
 ## 7. 4×4 布局错误修复（2026-12-18）
 

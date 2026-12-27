@@ -7,7 +7,7 @@
 ## 直接玩
 
 **在线试玩：** [https://xiaoman-slide.xudongdedong.workers.dev](https://xiaoman-slide.xudongdedong.workers.dev)  
-**源码仓库：** [xudongdedong1988/xiaoman-slide](https://github.com/xudongdedong1988/xiaoman-slide)　·　[交付记录](docs/DELIVERY.md)
+**源码仓库：** [cxd0211/xiaoman-slide](https://github.com/cxd0211/xiaoman-slide)　·　[交付记录](docs/DELIVERY.md)
 
 本地：下载本仓库，用现代浏览器打开 `index.html`。也可在仓库目录运行 `npm run dev`，打开终端显示的本地地址。
 
