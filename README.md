@@ -66,7 +66,7 @@ docs/                  验证证据、实拍与发布记录
 
 ## 参与和反馈
 
-本仓库公开运营，欢迎提交 Issue 或 Pull Request。线上试玩地址是 <https://xiaoman-slide.xudongdedong.workers.dev/>；本地目录为 `~/Desktop/GitHub项目-华容道`。历史 v1.0.0 快照另存于 `~/Desktop/GitHub项目-归档/`，仅作留档。
+本仓库公开运营，欢迎提交 Issue 或 Pull Request。线上试玩地址是 <https://xiaoman-slide.xudongdedong.workers.dev/>；本地目录为 `~/Desktop/项目/源码项目/xiaoman-slide`。历史 v1.0.0 快照另存于 `~/Desktop/项目/归档/游戏项目/`，仅作留档。
 
 ## 开源许可
 
